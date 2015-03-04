@@ -13,7 +13,6 @@
 - minus1
 - minus2
 - minus3
-
 * one
     + two
         - three
