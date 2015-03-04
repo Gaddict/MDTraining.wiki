@@ -7,8 +7,12 @@
 
 
 * asta
-+ plus
-- minus
++ plus1
++ plus2
++ plus3
+- minus1
+- minus2
+- minus3
 
 * one
     + two
